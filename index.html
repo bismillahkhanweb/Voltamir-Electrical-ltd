@@ -1,0 +1,2167 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- MASTERCLASS SEO LOCAL TITLE -->
+    <title>
+      Voltamir Electrical Ltd – Trusted Local Electrician in Manchester
+    </title>
+
+    <!-- PERFECTLY OPTIMIZED META DESCRIPTION (Max 155 Characters) -->
+    <meta
+      name="description"
+      content="Top-rated certified electrician in Manchester. 24/7 emergency repairs, home rewiring, lighting & EICR testing across Greater Manchester. Call 07429 177244." />
+
+    <!-- FRAMEWORKS & FONTS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet" />
+
+    <!-- TAILWIND CONFIGURATION LAYER -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: "#EFF6FF",
+                100: "#DBEAFE",
+                200: "#BFDBFE",
+                300: "#93C5FD",
+                400: "#60A5FA",
+                500: "#3B82F6",
+                600: "#2563EB",
+                700: "#1D4ED8",
+                800: "#1E40AF",
+                900: "#1E3A8A",
+                950: "#0F2557",
+              },
+              coal: {
+                50: "#F9FAFB",
+                100: "#F3F4F6",
+                200: "#E5E7EB",
+                300: "#D1D5DB",
+                400: "#9CA3AF",
+                500: "#6B7280",
+                600: "#4B5563",
+                700: "#374151",
+                800: "#1F2937",
+                900: "#111827",
+                950: "#0A0E1A",
+              },
+            },
+            fontFamily: {
+              serif: ['"Playfair Display"', "serif"],
+              sans: ['"Manrope"', "sans-serif"],
+            },
+            letterSpacing: {
+              tighter: "-0.04em",
+              tight: "-0.02em",
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      body {
+        font-family: "Manrope", sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+      @keyframes scaleIn {
+        from {
+          opacity: 0;
+          transform: scale(0.92);
+        }
+        to {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+      @keyframes slideDown {
+        from {
+          opacity: 0;
+          transform: translateY(-10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      @keyframes pulse-ring {
+        0% {
+          transform: scale(1);
+          opacity: 0.5;
+        }
+        100% {
+          transform: scale(2);
+          opacity: 0;
+        }
+      }
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-8px);
+        }
+      }
+      .anim-fade-up {
+        animation: fadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      .anim-fade-up-d1 {
+        animation: fadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.12s forwards;
+        opacity: 0;
+      }
+      .anim-fade-up-d2 {
+        animation: fadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.24s forwards;
+        opacity: 0;
+      }
+      .anim-fade-up-d3 {
+        animation: fadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.36s forwards;
+        opacity: 0;
+      }
+      .anim-fade-up-d4 {
+        animation: fadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.48s forwards;
+        opacity: 0;
+      }
+      .anim-scale-in {
+        animation: scaleIn 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      .anim-slide-down {
+        animation: slideDown 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(30px);
+        transition:
+          opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+          transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .reveal.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      .reveal-d1 {
+        transition-delay: 0.08s;
+      }
+      .reveal-d2 {
+        transition-delay: 0.16s;
+      }
+      .reveal-d3 {
+        transition-delay: 0.24s;
+      }
+      .reveal-d4 {
+        transition-delay: 0.32s;
+      }
+      .reveal-d5 {
+        transition-delay: 0.4s;
+      }
+      .reveal-d6 {
+        transition-delay: 0.48s;
+      }
+
+      .service-card {
+        transition:
+          transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+          box-shadow 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+          border-color 0.3s;
+        box-shadow: 0 12px 32px -20px rgba(15, 23, 42, 0.12);
+      }
+      .service-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 28px 70px -28px rgba(15, 23, 42, 0.18);
+        border-color: #bfdbfe;
+      }
+      .service-card:hover .svc-icon {
+        background: #2563eb;
+        color: white;
+        transform: scale(1.08);
+      }
+      .svc-icon {
+        transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      .why-card {
+        transition:
+          transform 0.35s ease,
+          box-shadow 0.35s ease;
+        box-shadow: 0 12px 34px -24px rgba(15, 23, 42, 0.08);
+      }
+      .why-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 22px 44px -24px rgba(15, 23, 42, 0.14);
+      }
+
+      .gallery-item {
+        overflow: hidden;
+        cursor: pointer;
+        transition:
+          transform 0.35s ease,
+          box-shadow 0.35s ease;
+        border-radius: 1.5rem;
+        box-shadow: 0 18px 50px -30px rgba(15, 23, 42, 0.14);
+      }
+      .gallery-item:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 28px 70px -32px rgba(15, 23, 42, 0.18);
+      }
+      .gallery-item img {
+        transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .gallery-item:hover img {
+        transform: scale(1.08);
+      }
+      .gallery-item::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          to top,
+          rgba(10, 14, 26, 0.5),
+          transparent 50%
+        );
+        opacity: 0;
+        transition: opacity 0.4s;
+      }
+      .gallery-item:hover::after {
+        opacity: 1;
+      }
+
+      .cta-primary {
+        transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+        box-shadow: 0 10px 30px -10px rgba(37, 99, 235, 0.35);
+      }
+      .cta-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 36px -10px rgba(37, 99, 235, 0.45);
+      }
+
+      input:focus,
+      textarea:focus {
+        outline: none;
+        border-color: #2563eb;
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+      }
+
+      .lightbox-overlay {
+        transition: opacity 0.3s ease;
+      }
+      .lightbox-img {
+        transition:
+          transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+          opacity 0.3s;
+      }
+
+      .hero-bg-pattern {
+        background-image:
+          radial-gradient(
+            ellipse 80% 60% at 70% 40%,
+            rgba(37, 99, 235, 0.08),
+            transparent
+          ),
+          radial-gradient(
+            ellipse 50% 50% at 20% 80%,
+            rgba(37, 99, 235, 0.04),
+            transparent
+          );
+      }
+
+      .text-gradient {
+        background: linear-gradient(135deg, #2563eb, #60a5fa);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+    </style>
+  </head>
+  <body class="bg-white text-coal-800">
+    <!-- ═══════════ TOP ACCENT BAR ═══════════ -->
+    <div class="bg-coal-950 text-white text-xs sm:text-sm py-2.5 px-4 sm:px-8">
+      <div class="max-w-7xl mx-auto flex items-center justify-between">
+        <div class="flex items-center gap-5">
+          <span class="flex items-center gap-1.5">
+            <span class="relative flex h-2 w-2">
+              <span
+                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-60"></span>
+              <span
+                class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+            </span>
+            <span class="text-coal-300">Emergency Call-Outs Until 10 PM</span>
+          </span>
+          <span class="hidden sm:flex items-center gap-1.5 text-coal-400">
+            <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+            UK Local Service
+          </span>
+        </div>
+        <div class="flex items-center gap-4">
+          <span class="flex items-center gap-1.5">
+            <span class="font-semibold text-white"
+              >📍 Serving All of Manchester</span
+            >
+          </span>
+          <a
+            href="tel:+447429177244"
+            class="hidden md:flex items-center gap-1.5 text-brand-300 hover:text-brand-200 transition-colors font-medium">
+            <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+            07429 177244
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════ NAVIGATION ═══════════ -->
+    <header
+      id="navbar"
+      class="sticky top-0 z-50 bg-white/90 backdrop-blur-xl border-b border-coal-100/80 transition-all duration-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg: S">
+        <div class="flex items-center justify-between h-16 sm:h-[72px]">
+          <a href="#" class="flex items-center gap-2.5 group">
+            <div
+              class="w-10 h-10 sm:w-11 sm:h-11 bg-brand-600 rounded-lg flex items-center justify-center group-hover:bg-brand-700 transition-colors shadow-sm shadow-brand-600/20">
+              <img
+                src="images/voltamir-electrical-ltd.png"
+                alt="voltamir-electrical-ltd-services"
+                class="w-full h-full object-contain p-1" />
+            </div>
+            <div class="leading-tight">
+              <span
+                class="font-bold text-coal-950 text-sm sm:text-base block tracking-tight"
+                >Voltamir</span
+              >
+              <span
+                class="text-[10px] text-gray-600 font-bold tracking-widest uppercase block mt-0.5"
+                >Electrical Ltd</span
+              >
+            </div>
+          </a>
+
+          <!-- FIXED NAV CONTAINER: Centers links cleanly with the dropdown menu integrated -->
+          <nav
+            class="hidden lg:flex items-center justify-center mx-auto gap-4 xl:gap-6">
+            <!-- SERVICES DROPDOWN CONTAINER -->
+            <div class="relative group/dropdown py-2">
+              <a
+                href="#services"
+                class="flex items-center gap-1 px-3 py-2 text-[14px] font-semibold text-coal-600 hover:text-brand-600 hover:bg-brand-50 rounded-lg transition-all"
+                >Services
+                <!-- Small down arrow indicator -->
+                <svg
+                  class="w-4 h-4 transition-transform group-hover/dropdown:rotate-180"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="2.5">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19 9l-7 7-7-7" />
+                </svg>
+              </a>
+
+              <!-- DROPDOWN MENU LIST (Reveals cleanly on mouse hover) -->
+              <div
+                class="absolute left-0 top-full w-64 bg-white border border-gray-100 rounded-xl shadow-xl opacity-0 invisible group-hover/dropdown:opacity-100 group-hover/dropdown:visible transition-all duration-200 z-50 p-2 mt-1">
+                <a
+                  href="#service-emergency"
+                  class="block px-4 py-2.5 text-[13px] font-semibold text-gray-700 hover:bg-brand-50 hover:text-brand-600 rounded-lg transition-colors"
+                  >⚡ Emergency Electrical Repairs</a
+                >
+                <a
+                  href="#service-rewire"
+                  class="block px-4 py-2.5 text-[13px] font-semibold text-gray-700 hover:bg-brand-50 hover:text-brand-600 rounded-lg transition-colors"
+                  >🏠 Full House Rewiring</a
+                >
+                <a
+                  href="#service-lighting"
+                  class="block px-4 py-2.5 text-[13px] font-semibold text-gray-700 hover:bg-brand-50 hover:text-brand-600 rounded-lg transition-colors"
+                  >💡 Lighting Installation</a
+                >
+                <a
+                  href="#service-sockets"
+                  class="block px-4 py-2.5 text-[13px] font-semibold text-gray-700 hover:bg-brand-50 hover:text-brand-600 rounded-lg transition-colors"
+                  >🔌 Socket & Switch Fitting</a
+                >
+                <a
+                  href="#service-appliance"
+                  class="block px-4 py-2.5 text-[13px] font-semibold text-gray-700 hover:bg-brand-50 hover:text-brand-600 rounded-lg transition-colors"
+                  >🍳 Oven & Cooker Installation</a
+                >
+                <a
+                  href="#service-faults"
+                  class="block px-4 py-2.5 text-[13px] font-semibold text-gray-700 hover:bg-brand-50 hover:text-brand-600 rounded-lg transition-colors"
+                  >🔍 Electrical Fault Finding</a
+                >
+                <a
+                  href="#service-eicr"
+                  class="block px-4 py-2.5 text-[13px] font-semibold text-gray-700 hover:bg-brand-50 hover:text-brand-600 rounded-lg transition-colors"
+                  >📋 Electrical Safety Inspection</a
+                >
+              </div>
+            </div>
+
+            <a
+              href="#about"
+              class="px-3 py-2 text-[14px] font-semibold text-coal-600 hover:text-brand-600 hover:bg-brand-50 rounded-lg transition-all"
+              >About</a
+            >
+            <a
+              href="#gallery"
+              class="px-3 py-2 text-[14px] font-semibold text-coal-600 hover:text-brand-600 hover:bg-brand-50 rounded-lg transition-all"
+              >Gallery</a
+            >
+            <a
+              href="#reviews"
+              class="px-3 py-2 text-[14px] font-semibold text-coal-600 hover:text-brand-600 hover:bg-brand-50 rounded-lg transition-all"
+              >Reviews</a
+            >
+            <a
+              href="#contact"
+              class="px-3 py-2 text-[14px] font-semibold text-coal-600 hover:text-brand-600 hover:bg-brand-50 rounded-lg transition-all"
+              >Contact</a
+            >
+          </nav>
+
+          <div class="flex items-center gap-2 sm:gap-3">
+            <a
+              href="https://wa.me/447429177244?text=Hi%20Amir%2C%20I%20need%20electrical%20help."
+              target="_blank"
+              rel="noopener"
+              class="hidden sm:flex items-center gap-2 px-3.5 py-2 text-xs font-semibold text-green-700 bg-green-50 hover:bg-green-100 rounded-lg transition-colors border border-green-200/60">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+              WhatsApp
+            </a>
+            <a
+              href="tel:+447429177244"
+              class="flex items-center gap-2 px-4 sm:px-5 py-2.5 sm:py-2.5 bg-brand-600 hover:bg-brand-700 text-white text-sm font-bold rounded-lg transition-all cta-primary">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+              <span class="hidden sm:inline">Call Now</span>
+              <span class="sm:hidden">Call</span>
+            </a>
+            <button
+              id="mobile-menu-btn"
+              class="lg:hidden p-2 text-coal-500 hover:text-brand-600 transition-colors"
+              aria-label="Menu">
+              <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu"
+        class="hidden lg:hidden bg-white border-t border-coal-100 shadow-xl shadow-coal-900/5">
+        <div class="px-4 py-3 space-y-0.5">
+          <!-- MOBILE SERVICES ACCORDION BUTTON -->
+          <div>
+            <button
+              id="mobile-services-btn"
+              class="w-full flex items-center justify-between px-4 py-3 text-coal-700 hover:bg-brand-50 hover:text-brand-600 rounded-lg font-medium text-sm transition-colors">
+              <span>Services</span>
+              <svg
+                id="mobile-services-arrow"
+                class="w-4 h-4 transition-transform duration-200"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="2.5">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+
+            <!-- MOBILE SERVICES SUB-MENU LINKS (Hidden by default) -->
+            <div
+              id="mobile-services-dropdown"
+              class="hidden pl-6 pr-2 py-1 bg-gray-50/50 rounded-lg space-y-0.5 mt-0.5">
+              <a
+                href="#service-emergency"
+                class="mob-link block px-4 py-2 text-[13px] text-gray-600 hover:text-brand-600 transition-colors"
+                >⚡ Emergency Electrical Repairs</a
+              >
+              <a
+                href="#service-rewire"
+                class="mob-link block px-4 py-2 text-[13px] text-gray-600 hover:text-brand-600 transition-colors"
+                >🏠 Full House Rewiring</a
+              >
+              <a
+                href="#service-lighting"
+                class="mob-link block px-4 py-2 text-[13px] text-gray-600 hover:text-brand-600 transition-colors"
+                >💡 Lighting Installation</a
+              >
+              <a
+                href="#service-sockets"
+                class="mob-link block px-4 py-2 text-[13px] text-gray-600 hover:text-brand-600 transition-colors"
+                >🔌 Socket & Switch Fitting</a
+              >
+              <a
+                href="#service-appliance"
+                class="mob-link block px-4 py-2 text-[13px] text-gray-600 hover:text-brand-600 transition-colors"
+                >🍳 Oven & Cooker Installation</a
+              >
+              <a
+                href="#service-faults"
+                class="mob-link block px-4 py-2 text-[13px] text-gray-600 hover:text-brand-600 transition-colors"
+                >🔍 Electrical Fault Finding</a
+              >
+              <a
+                href="#service-eicr"
+                class="mob-link block px-4 py-2 text-[13px] text-gray-600 hover:text-brand-600 transition-colors"
+                >📋 Safety Inspection (EICR)</a
+              >
+            </div>
+          </div>
+
+          <a
+            href="#about"
+            class="mob-link block px-4 py-3 text-coal-700 hover:bg-brand-50 hover:text-brand-600 rounded-lg font-medium text-sm transition-colors"
+            >About Amir</a
+          >
+          <a
+            href="#gallery"
+            class="mob-link block px-4 py-3 text-coal-700 hover:bg-brand-50 hover:text-brand-600 rounded-lg font-medium text-sm transition-colors"
+            >Gallery</a
+          >
+          <a
+            href="#reviews"
+            class="mob-link block px-4 py-3 text-coal-700 hover:bg-brand-50 hover:text-brand-600 rounded-lg font-medium text-sm transition-colors"
+            >Reviews</a
+          >
+          <a
+            href="#contact"
+            class="mob-link block px-4 py-3 text-coal-700 hover:bg-brand-50 hover:text-brand-600 rounded-lg font-medium text-sm transition-colors"
+            >Contact</a
+          >
+
+          <div class="pt-2 mt-2 border-t border-coal-100 space-y-2">
+            <a
+              href="https://wa.me/447429177244?text=Hi%20Amir%2C%20I%20need%20electrical%20help."
+              target="_blank"
+              rel="noopener"
+              class="flex items-center justify-center gap-2 px-4 py-3 text-green-700 bg-green-50 hover:bg-green-100 rounded-lg font-semibold text-sm border border-green-200/60">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+              Message on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ═══════════ HERO SECTION ═══════════ -->
+    <section class="relative bg-coal-950 overflow-hidden hero-bg-pattern">
+      <div class="absolute inset-0">
+        <img
+          src="images/toolmash-expo-PkHf7BUWbtk-unsplash.jpg"
+          alt=""
+          class="w-full h-full object-cover brightness-110 contrast-110 saturate-125" />
+
+        <div
+          class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/35 to-black/20"></div>
+
+        <div
+          class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/10"></div>
+      </div>
+      <!-- Decorative elements -->
+      <div
+        class="absolute top-1/2 right-[10%] -translate-y-1/2 w-[500px] h-[500px] bg-brand-600/10 rounded-full blur-[100px] pointer-events-none"></div>
+      <div
+        class="absolute bottom-0 left-[20%] w-[300px] h-[300px] bg-brand-500/5 rounded-full blur-[70px] pointer-events-none"></div>
+
+      <div
+        class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-36">
+        <div class="max-w-3xl">
+          <div
+            class="anim-fade-up inline-flex items-center gap-2.5 bg-white/[0.08] backdrop-blur-sm border border-white/[0.08] rounded-full px-4 py-2 mb-7">
+            <span class="relative flex h-2 w-2">
+              <span
+                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-60"></span>
+              <span
+                class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+            </span>
+            <span class="text-coal-300 text-xs font-bold tracking-wide"
+              >Emergency Electrical Support · Fast Local Response</span
+            >
+          </div>
+          <h1
+            class="anim-fade-up-d1 font-serif text-3xl sm:text-[2rem] md:text-5xl lg:text-[3.5rem] text-white font-semibold leading-[1.05] tracking-tight mb-4">
+            Reliable Local Electrician in Manchester
+          </h1>
+          <p
+            class="anim-fade-up-d2 text-lg sm:text-xl text-zinc-300 font-bold mb-6">
+            Fast, Safe & Professional Electrical Services
+          </p>
+
+          <p
+            class="anim-fade-up-d2 text-base sm:text-lg md:text-xl text-coal-200 font-semibold leading-relaxed mb-4 max-w-2xl">
+            Trusted 5.0⭐ rated electrician providing emergency call-outs,
+            repairs, and installations across Manchester, UK.
+          </p>
+
+          <p
+            class="anim-fade-up-d2 text-sm sm:text-base text-brand-100 font-bold mb-9">
+            Call now for fast response within your area.
+          </p>
+
+          <!-- FIXED BUTTON STRATUM CONTAINER: Even horizontal line widths -->
+          <div class="anim-fade-up-d3 flex flex-col sm:flex-row gap-3.5">
+            <a
+              href="tel:+447429177244"
+              class="group flex items-center justify-center gap-3 px-6 sm:w-[340px] py-4 bg-brand-500 hover:bg-brand-400 text-white font-bold text-base sm:text-[17px] rounded-3xl transition-all shadow-[0_20px_60px_-30px_rgba(59,130,246,0.9)] cta-primary">
+              <i
+                data-lucide="phone"
+                class="w-5 h-5 group-hover:animate-bounce"></i>
+              Emergency Call: 07429 177244
+            </a>
+            <a
+              href="#contact"
+              class="group flex items-center justify-center gap-3 px-6 sm:w-[340px] py-4 bg-white/10 hover:bg-white/20 text-white font-bold text-base sm:text-[17px] rounded-3xl transition-all border border-white/20 backdrop-blur-sm">
+              <i data-lucide="file-text" class="w-5 h-5"></i>
+              Request Free Quote
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="fixed inset-x-4 bottom-4 z-50 md:hidden">
+      <a
+        href="tel:+447429177244"
+        class="flex items-center justify-center gap-3 px-5 py-4 bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm rounded-full shadow-xl transition-all">
+        <i data-lucide="phone" class="w-5 h-5"></i>
+        Call Now for Fast Response
+      </a>
+    </div>
+
+    <!-- ═══════════ TRUST STRIP ═══════════ -->
+    <section class="bg-coal-50 border-b border-coal-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div
+            class="bg-white border border-coal-100 rounded-3xl p-6 shadow-sm flex items-start gap-4">
+            <div
+              class="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-600 text-white">
+              <i data-lucide="star" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p
+                class="text-xs uppercase tracking-[0.2em] text-brand-600 font-semibold mb-2">
+                Top-Rated Service
+              </p>
+              <p class="text-coal-800 font-semibold">
+                Trusted local Manchester electrician
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="bg-white border border-coal-100 rounded-3xl p-6 shadow-sm flex items-start gap-4">
+            <div
+              class="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-600 text-white">
+              <i data-lucide="map-pin" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p
+                class="text-xs uppercase tracking-[0.2em] text-brand-600 font-semibold mb-2">
+                Fully Insured & Protected
+              </p>
+              <p class="text-coal-800 font-semibold">
+                Professional, reliable local service
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="bg-white border border-coal-100 rounded-3xl p-6 shadow-sm flex items-start gap-4">
+            <div
+              class="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-600 text-white">
+              <i data-lucide="clock" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p
+                class="text-xs uppercase tracking-[0.2em] text-brand-600 font-semibold mb-2">
+                Fast Response Guarantee
+              </p>
+              <p class="text-coal-800 font-semibold">
+                Same-day support when you need it
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="bg-white border border-coal-100 rounded-3xl p-6 shadow-sm flex items-start gap-4">
+            <div
+              class="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-600 text-white">
+              <i data-lucide="award" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p
+                class="text-xs uppercase tracking-[0.2em] text-brand-600 font-semibold mb-2">
+                Fully Qualified Electrician
+              </p>
+              <p class="text-coal-800 font-semibold">
+                British safety standards fully compliant
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ SERVICES SECTION ═══════════ -->
+    <section id="services" class="py-20 sm:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14 sm:mb-18">
+          <span
+            class="reveal inline-block text-brand-600 font-bold text-xs tracking-[0.15em] uppercase mb-3"
+            >What We Do</span
+          >
+          <h2
+            class="reveal reveal-d1 font-serif text-2xl sm:text-3xl lg:text-[2.75rem] text-coal-950 tracking-tight mb-4">
+            Commercial & Domestic Electrical Services
+          </h2>
+          <p
+            class="reveal reveal-d2 text-coal-600 text-base sm:text-lg font-medium leading-relaxed">
+            Emergency repairs, safety upgrades, and clean installations in
+            Manchester from fully certified electricians.
+          </p>
+        </div>
+
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+          <!-- Service 1 - Emergency -->
+
+          <div
+            id="service-emergency"
+            class="service-card reveal bg-white border border-coal-100 rounded-2xl overflow-hidden group">
+            <!-- Image (slightly taller) -->
+            <div class="relative h-48 overflow-hidden">
+              <img
+                src="images/emergency-electrical-repairs.jpg"
+                alt="Emergency Electrical Repairs"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+
+              <!-- Gradient overlay -->
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+
+              <!-- Badge -->
+              <div
+                class="absolute top-3 left-3 bg-red-500 text-white text-[11px] px-2 py-1 rounded-md font-semibold shadow">
+                24/7 Emergency
+              </div>
+            </div>
+
+            <!-- Content (slightly more spacing) -->
+            <div class="p-7">
+              <h3
+                class="font-semibold text-coal-900 text-[16px] mb-2 tracking-tight">
+                Emergency Electrical Repairs
+              </h3>
+
+              <p class="text-coal-500 text-sm leading-relaxed mb-5">
+                Power failures, sparking, or dangerous faults—rapid response
+                from a 24/7 emergency electrician in Manchester.
+              </p>
+
+              <a
+                href="tel:+447429177244"
+                class="inline-flex items-center gap-1.5 text-red-500 text-xs font-bold uppercase tracking-wider group-hover:gap-2.5 transition-all">
+                Call Amir Now
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+          <!-- Service 2 -->
+          <div
+            id="service-rewire"
+            class="service-card reveal reveal-d1 bg-white border border-coal-100 rounded-2xl overflow-hidden group">
+            <!-- Image -->
+            <div class="relative h-48 overflow-hidden">
+              <img
+                src="images/full-house-rewiring.jpeg"
+                alt="Full House Rewiring"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+
+              <!-- Gradient overlay -->
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+
+              <!-- Badge -->
+              <div
+                class="absolute top-3 left-3 bg-blue-600 text-white text-[11px] px-2 py-1 rounded-md font-semibold shadow">
+                Full Rewire
+              </div>
+            </div>
+
+            <!-- Content -->
+            <div class="p-7">
+              <h3
+                class="font-semibold text-coal-900 text-[16px] mb-2 tracking-tight">
+                Full House Rewiring
+              </h3>
+
+              <p class="text-coal-500 text-sm leading-relaxed mb-5">
+                Complete home rewiring for older properties, extensions, and
+                renovations done safely to UK safety standards.
+              </p>
+
+              <a
+                href="tel:+447429177244"
+                class="inline-flex items-center gap-1.5 text-brand-600 text-xs font-bold uppercase tracking-wider group-hover:gap-2.5 transition-all">
+                Get Free Quote
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div
+            id="service-lighting"
+            class="service-card reveal reveal-d2 bg-white border border-coal-100 rounded-2xl overflow-hidden group">
+            <!-- Image -->
+            <div class="relative h-48 overflow-hidden">
+              <img
+                src="images/lighting-installation.jpeg"
+                alt="Lighting Installation"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+
+              <!-- Gradient overlay -->
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+
+              <!-- Badge -->
+              <div
+                class="absolute top-3 left-3 bg-yellow-500 text-white text-[11px] px-2 py-1 rounded-md font-semibold shadow">
+                Lighting
+              </div>
+            </div>
+
+            <!-- Content -->
+            <div class="p-7">
+              <h3
+                class="font-semibold text-coal-900 text-[16px] mb-2 tracking-tight">
+                Lighting Installation
+              </h3>
+
+              <p class="text-coal-500 text-sm leading-relaxed mb-5">
+                Interior, exterior, and feature LED lighting fitted neatly and
+                professionally by a local Manchester electrician.
+              </p>
+
+              <a
+                href="tel:+447429177244"
+                class="inline-flex items-center gap-1.5 text-brand-600 text-xs font-bold uppercase tracking-wider group-hover:gap-2.5 transition-all">
+                Get Free Quote
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Service 4 -->
+          <div
+            id="service-sockets"
+            class="service-card reveal reveal-d3 bg-white border border-coal-100 rounded-2xl overflow-hidden group">
+            <!-- Image -->
+            <div class="relative h-48 overflow-hidden">
+              <img
+                src="images/socket-switch-installation.jpg"
+                alt="Socket and Switch Installation"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+
+              <!-- Gradient overlay -->
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+
+              <!-- Badge -->
+              <div
+                class="absolute top-3 left-3 bg-blue-500 text-white text-[11px] px-2 py-1 rounded-md font-semibold shadow">
+                Sockets & Switches
+              </div>
+            </div>
+
+            <!-- Content -->
+            <div class="p-7">
+              <h3
+                class="font-semibold text-coal-900 text-[16px] mb-2 tracking-tight">
+                Socket & Switch Fitting
+              </h3>
+
+              <p class="text-coal-500 text-sm leading-relaxed mb-5">
+                New extra plug sockets, modern USB outlets, and smart switches
+                installed cleanly with minimal disruption.
+              </p>
+
+              <a
+                href="tel:+447429177244"
+                class="inline-flex items-center gap-1.5 text-brand-600 text-xs font-bold uppercase tracking-wider group-hover:gap-2.5 transition-all">
+                Get Free Quote
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Service 5 -->
+          <div
+            id="service-appliance"
+            class="service-card reveal bg-white border border-coal-100 rounded-2xl overflow-hidden group">
+            <!-- Image -->
+            <div class="relative h-48 overflow-hidden">
+              <img
+                src="images/kitchen-appliance-installation.jpg"
+                alt="Oven and Appliance Wiring"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+
+              <!-- Gradient overlay -->
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+
+              <!-- Badge -->
+              <div
+                class="absolute top-3 left-3 bg-orange-500 text-white text-[11px] px-2 py-1 rounded-md font-semibold shadow">
+                Appliance Wiring
+              </div>
+            </div>
+
+            <!-- Content -->
+            <div class="p-7">
+              <h3
+                class="font-semibold text-coal-900 text-[16px] mb-2 tracking-tight">
+                Oven & Cooker Installation
+              </h3>
+
+              <p class="text-coal-500 text-sm leading-relaxed mb-5">
+                Safe electrical wiring and professional connection for kitchen
+                ovens, hobs, cookers, and high-power appliances.
+              </p>
+
+              <a
+                href="tel:+447429177244"
+                class="inline-flex items-center gap-1.5 text-brand-600 text-xs font-bold uppercase tracking-wider group-hover:gap-2.5 transition-all">
+                Book Now
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Service 6 -->
+          <div
+            id="service-faults"
+            class="service-card reveal reveal-d1 bg-white border border-coal-100 rounded-2xl overflow-hidden group">
+            <!-- Image -->
+            <div class="relative h-48 overflow-hidden">
+              <img
+                src="images/Electrical-Fault-Finding.jpg"
+                alt="Electrical Fault Finding"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+
+              <!-- Gradient Overlay -->
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+
+              <!-- Badge -->
+              <div
+                class="absolute top-3 left-3 bg-red-500 text-white text-[11px] px-2 py-1 rounded-md font-semibold shadow">
+                Fault Finding
+              </div>
+            </div>
+
+            <!-- Content -->
+            <div class="p-7">
+              <h3
+                class="font-semibold text-coal-900 text-[16px] mb-2 tracking-tight">
+                Electrical Fault Finding
+              </h3>
+
+              <p class="text-coal-500 text-sm leading-relaxed mb-5">
+                Fast, expert diagnosis of home faults including tripping fuse
+                boxes, flickering lights, and local power outages.
+              </p>
+
+              <a
+                href="tel:+447429177244"
+                class="inline-flex items-center gap-1.5 text-brand-600 text-xs font-bold uppercase tracking-wider group-hover:gap-2.5 transition-all">
+                Get Fast Help
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Service 7 -->
+          <div
+            id="service-eicr"
+            class="service-card reveal reveal-d2 bg-white border border-coal-100 rounded-2xl overflow-hidden group">
+            <!-- Image -->
+            <div class="relative h-48 overflow-hidden">
+              <img
+                src="images/emergency-electrician-fixing-wires.jpg"
+                alt="Electrical Safety Inspection"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+
+              <!-- Gradient Overlay -->
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+
+              <!-- Badge -->
+              <div
+                class="absolute top-3 left-3 bg-green-600 text-white text-[11px] px-2 py-1 rounded-md font-semibold shadow">
+                EICR & Testing
+              </div>
+            </div>
+
+            <!-- Content -->
+            <div class="p-7">
+              <h3
+                class="font-semibold text-coal-900 text-[16px] mb-2 tracking-tight">
+                Electrical Safety Inspection
+              </h3>
+
+              <p class="text-coal-500 text-sm leading-relaxed mb-5">
+                Certified EICR reports, landlord safety certificates, and
+                property inspections to ensure UK compliance.
+              </p>
+
+              <a
+                href="tel:+447429177244"
+                class="inline-flex items-center gap-1.5 text-brand-600 text-xs font-bold uppercase tracking-wider group-hover:gap-2.5 transition-all">
+                Book Test Now
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- CTA Card -->
+          <div
+            class="reveal reveal-d3 bg-brand-600 rounded-2xl p-6 sm:p-7 flex flex-col justify-between text-white">
+            <div>
+              <h3 class="font-semibold text-[16px] mb-2 tracking-tight">
+                Not Sure What You Need?
+              </h3>
+              <p class="text-brand-100 text-sm leading-relaxed mb-6">
+                Speak directly with Amir for expert local advice and a free,
+                no-obligation quote. Get the right solution for your Manchester
+                home or business.
+              </p>
+            </div>
+
+            <a
+              href="tel:+447429177244"
+              class="flex items-center justify-center gap-2 px-5 py-3.5 bg-white text-brand-700 font-bold text-sm rounded-xl hover:bg-brand-50 transition-colors">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+              Call Amir Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ ABOUT SECTION ═══════════ -->
+    <section id="about" class="py-20 sm:py-28 bg-coal-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+          <!-- Image -->
+          <div class="lg:col-span-5 reveal">
+            <div class="relative">
+              <div
+                class="rounded-2xl overflow-hidden shadow-2xl shadow-coal-900/10">
+                <img
+                  src="images/voltamir-electrical-ltd.png"
+                  alt="Amir – Professional electrician"
+                  class="w-full h-[340px] sm:h-[420px] lg:h-[520px] object-cover" />
+              </div>
+              <!-- Floating stat card -->
+              <div
+                class="absolute -bottom-5 -right-3 sm:-bottom-6 sm:-right-5 bg-white rounded-xl shadow-xl shadow-coal-900/10 border border-coal-100 px-5 py-4"
+                style="box-shadow: 0 8px 40px -8px rgba(37, 99, 235, 0.2)">
+                <div class="flex items-center gap-3">
+                  <div
+                    class="w-11 h-11 bg-brand-600 rounded-full flex items-center justify-center">
+                    <i data-lucide="zap" class="w-5 h-5 text-white"></i>
+                  </div>
+                  <div>
+                    <p class="text-coal-950 font-bold text-lg leading-tight">
+                      5.0⭐ Google Rating
+                    </p>
+                    <p
+                      class="text-coal-400 text-[11px] font-medium tracking-wide">
+                      (Based on Customer Reviews)
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- Decorative -->
+              <div
+                class="absolute -top-4 -left-4 w-24 h-24 bg-brand-100 rounded-2xl -z-10"></div>
+            </div>
+          </div>
+
+          <!-- Content -->
+          <div class="lg:col-span-7">
+            <span
+              class="reveal inline-block text-brand-600 font-semibold text-xs tracking-[0.15em] uppercase mb-3"
+              >About Amir</span
+            >
+            <h2
+              class="reveal reveal-d1 font-serif text-2xl sm:text-3xl lg:text-[2.25rem] text-coal-950 tracking-tight mb-6 leading-[1.15]">
+              Your Local Electrician,<br />Not a Faceless Company
+            </h2>
+
+            <div
+              class="space-y-4 text-coal-600 text-[15px] leading-[1.75] mb-8">
+              <p class="reveal reveal-d2">
+                Amir is a fully qualified local electrician based in Manchester,
+                UK. He provides reliable domestic and commercial electrical
+                services with a strong focus on electrical safety,
+                <strong class="text-coal-800"
+                  >quality workmanship, and completely honest pricing.</strong
+                >
+              </p>
+              <p class="reveal reveal-d3">
+                He is the person who answers your call, turns up on time, and
+                makes sure everything is safe before he leaves. With no
+                subcontractors and no hidden surprises, you get honest,
+                high-quality electrical work from a trusted Manchester expert
+                who genuinely cares about getting it right.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-2 gap-x-6 gap-y-4 mb-8">
+              <div class="reveal reveal-d2 flex items-start gap-3">
+                <div
+                  class="w-8 h-8 bg-brand-50 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i data-lucide="timer" class="w-4 h-4 text-brand-600"></i>
+                </div>
+                <div>
+                  <p class="text-coal-900 text-sm font-semibold">
+                    Fast Emergency Response
+                  </p>
+                  <p class="text-gray-600 font-bold text-xs mt-0.5">
+                    Rapid on-site support when you need help fast
+                  </p>
+                </div>
+              </div>
+              <div class="reveal reveal-d3 flex items-start gap-3">
+                <div
+                  class="w-8 h-8 bg-brand-50 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i
+                    data-lucide="message-circle"
+                    class="w-4 h-4 text-brand-600"></i>
+                </div>
+                <div>
+                  <p class="text-coal-900 text-sm font-semibold">
+                    Clear Communication
+                  </p>
+                  <p class="text-gray-600 font-bold text-xs mt-0.5">
+                    Every electrical job explained simply with zero confusion
+                  </p>
+                </div>
+              </div>
+              <div class="reveal reveal-d4 flex items-start gap-3">
+                <div
+                  class="w-8 h-8 bg-brand-50 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i
+                    data-lucide="check-circle-2"
+                    class="w-4 h-4 text-brand-600"></i>
+                </div>
+                <div>
+                  <p class="text-coal-900 text-sm font-semibold">
+                    Quality Installations
+                  </p>
+                  <p class="text-gray-600 font-bold text-xs mt-0.5">
+                    Certified Manchester trade workmanship done right first time
+                  </p>
+                </div>
+              </div>
+              <div class="reveal reveal-d5 flex items-start gap-3">
+                <div
+                  class="w-8 h-8 bg-brand-50 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i
+                    data-lucide="pound-sterling"
+                    class="w-4 h-4 text-brand-600"></i>
+                </div>
+                <div>
+                  <p class="text-coal-900 text-sm font-semibold">
+                    Honest Local Pricing
+                  </p>
+                  <p class="text-gray-600 font-bold text-xs mt-0.5">
+                    Transparent fixed rates with no hidden costs ever
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="reveal reveal-d5 flex flex-col sm:flex-row gap-3">
+              <a
+                href="tel:+447429177244"
+                class="flex items-center justify-center gap-2 px-7 py-3.5 bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm rounded-xl transition-all cta-primary">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+                Call Amir Directly
+              </a>
+              <a
+                href="#contact"
+                class="flex items-center justify-center gap-2 px-7 py-3.5 bg-coal-900 hover:bg-coal-800 text-white font-semibold text-sm rounded-xl transition-all">
+                <i data-lucide="file-text" class="w-4 h-4"></i>
+                Request a Quote
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ WHY CHOOSE US ═══════════ -->
+    <section class="py-20 sm:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14 sm:mb-18">
+          <span
+            class="reveal inline-block text-brand-600 font-bold text-xs tracking-[0.15em] uppercase mb-3"
+            >Why Choose Us</span
+          >
+          <h2
+            class="reveal reveal-d1 font-serif text-2xl sm:text-3xl lg:text-[2.75rem] text-coal-950 tracking-tight mb-4">
+            Trusted Electrical Services Across Greater Manchester
+          </h2>
+          <p
+            class="reveal reveal-d2 text-coal-600 text-base sm:text-lg font-medium leading-relaxed">
+            Premium care, fast local response, and fully qualified
+            workmanship—we make electrical repairs easy and transparent.
+          </p>
+        </div>
+
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+          <div
+            class="why-card reveal bg-coal-50 border border-coal-100 rounded-2xl p-7 text-center">
+            <div
+              class="w-12 h-12 bg-brand-600 text-white rounded-xl flex items-center justify-center mx-auto mb-5">
+              <i data-lucide="clock" class="w-5.5 h-5.5"></i>
+            </div>
+            <h3 class="font-semibold text-coal-900 text-[15px] mb-2">
+              Open Until 10 PM
+            </h3>
+            <p class="text-coal-500 text-sm leading-relaxed">
+              We provide fast, reliable evening support when regular
+              electricians are completely closed.
+            </p>
+          </div>
+
+          <div
+            class="why-card reveal reveal-d1 bg-coal-50 border border-coal-100 rounded-2xl p-7 text-center">
+            <div
+              class="w-12 h-12 bg-brand-600 text-white rounded-xl flex items-center justify-center mx-auto mb-5">
+              <i data-lucide="zap" class="w-5.5 h-5.5"></i>
+            </div>
+            <h3 class="font-semibold text-coal-900 text-[15px] mb-2">
+              Rapid Emergency Response
+            </h3>
+            <p class="text-coal-500 text-sm leading-relaxed">
+              Electrical emergencies do not wait—neither do we. Fast callouts
+              when it matters most.
+            </p>
+          </div>
+
+          <div
+            class="why-card reveal reveal-d2 bg-coal-50 border border-coal-100 rounded-2xl p-7 text-center">
+            <div
+              class="w-12 h-12 bg-yellow-500 text-white rounded-xl flex items-center justify-center mx-auto mb-5">
+              <i data-lucide="star" class="w-5.5 h-5.5"></i>
+            </div>
+            <h3 class="font-semibold text-coal-900 text-[15px] mb-2">
+              Landlord & EICR Approved
+            </h3>
+            <p class="text-coal-500 text-sm leading-relaxed">
+              Fully certified electrical inspections and safety certificates for
+              Manchester rental properties.
+            </p>
+          </div>
+
+          <div
+            class="why-card reveal reveal-d3 bg-coal-50 border border-coal-100 rounded-2xl p-7 text-center">
+            <div
+              class="w-12 h-12 bg-brand-600 text-white rounded-xl flex items-center justify-center mx-auto mb-5">
+              <i data-lucide="map-pin" class="w-5.5 h-5.5"></i>
+            </div>
+            <h3 class="font-semibold text-coal-900 text-[15px] mb-2">
+              Trusted Local Electrician
+            </h3>
+            <p class="text-coal-500 text-sm leading-relaxed">
+              Your neighborhood trade expert, known across the local community
+              for quality work.
+            </p>
+          </div>
+
+          <div
+            class="why-card reveal reveal-d4 bg-coal-50 border border-coal-100 rounded-2xl p-7 text-center">
+            <div
+              class="w-12 h-12 bg-brand-600 text-white rounded-xl flex items-center justify-center mx-auto mb-5">
+              <i data-lucide="eye" class="w-5.5 h-5.5"></i>
+            </div>
+            <h3 class="font-semibold text-coal-900 text-[15px] mb-2">
+              Transparent & Fair Pricing
+            </h3>
+            <p class="text-coal-500 text-sm leading-relaxed">
+              Know your exact job costs upfront. Absolutely no shock bills or
+              hidden extras.
+            </p>
+          </div>
+
+          <div
+            class="why-card reveal reveal-d5 bg-coal-50 border border-coal-100 rounded-2xl p-7 text-center">
+            <div
+              class="w-12 h-12 bg-brand-600 text-white rounded-xl flex items-center justify-center mx-auto mb-5">
+              <i data-lucide="sparkles" class="w-5.5 h-5.5"></i>
+            </div>
+            <h3 class="font-semibold text-coal-900 text-[15px] mb-2">
+              High-Quality Workmanship
+            </h3>
+            <p class="text-coal-500 text-sm leading-relaxed">
+              Every project is finished to the highest British standards. Clean,
+              neat, and built to last.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ REVIEWS SECTION ═══════════ -->
+    <section
+      id="reviews"
+      class="py-20 sm:py-28 bg-coal-950 relative overflow-hidden">
+      <div
+        class="absolute inset-0"
+        style="
+          background: radial-gradient(
+            ellipse 60% 50% at 50% 0%,
+            rgba(37, 99, 235, 0.08),
+            transparent
+          );
+        "></div>
+      <div
+        class="absolute bottom-0 right-0 w-[400px] h-[400px] bg-brand-600/5 rounded-full blur-[100px]"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14 sm:mb-18">
+          <span
+            class="reveal inline-block text-brand-400 font-semibold text-xs tracking-[0.15em] uppercase mb-3"
+            >Customer Reviews</span
+          >
+          <h2
+            class="reveal reveal-d1 font-serif text-2xl sm:text-3xl lg:text-[2.25rem] text-white tracking-tight mb-5">
+            Real Feedback from Real Customers
+          </h2>
+          <div
+            class="reveal reveal-d2 flex items-center justify-center gap-2 mb-2">
+            <div class="flex items-center gap-0.5">
+              <i
+                data-lucide="star"
+                class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+              <i
+                data-lucide="star"
+                class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+              <i
+                data-lucide="star"
+                class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+              <i
+                data-lucide="star"
+                class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+              <i
+                data-lucide="star"
+                class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+            </div>
+            <span class="text-white font-bold text-xl">5.0</span>
+            <span class="text-coal-400 text-sm">out of 5</span>
+          </div>
+          <p
+            class="reveal reveal-d2 text-coal-500 text-xs font-medium tracking-wider uppercase flex items-center justify-center gap-2">
+            <svg
+              class="w-3.5 h-3.5 text-brand-400"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+            Verified Google Reviews
+          </p>
+        </div>
+
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 max-w-4xl mx-auto">
+          <!-- Review 1 -->
+          <div
+            class="reveal bg-white/[0.04] backdrop-blur-sm border border-white/[0.07] rounded-2xl p-7 sm:p-8 hover:bg-white/[0.06] transition-colors duration-300">
+            <div class="flex items-center gap-1 mb-5">
+              <i
+                data-lucide="star"
+                class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+              <i
+                data-lucide="star"
+                class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+              <i
+                data-lucide="star"
+                class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+              <i
+                data-lucide="star"
+                class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+              <i
+                data-lucide="star"
+                class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+            </div>
+            <svg
+              class="w-8 h-8 text-brand-500/30 mb-4"
+              viewBox="0 0 24 24"
+              fill="currentColor">
+              <path
+                d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+            </svg>
+            <p class="text-coal-300 leading-[1.75] text-[15px] mb-7">
+              I had a new electric range oven delivered which required an
+              upgrade in the wired connections. Amir came within a couple of
+              hours of calling and installed the new wiring. Amir was very
+              friendly and explained the process well throughout. Couldn’t ask
+              for anything more, will definitely use Amir again if needed in the
+              future 👍 …
+            </p>
+            <div
+              class="flex items-center gap-3 pt-5 border-t border-white/[0.06]">
+              <div
+                class="w-10 h-10 bg-brand-600/80 rounded-full flex items-center justify-center text-white font-bold text-xs">
+                GM
+              </div>
+              <div>
+                <p class="text-white font-medium text-sm">Google Review</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 2 -->
+          <div
+            class="reveal reveal-d1 bg-white/[0.04] backdrop-blur-sm border border-white/[0.07] rounded-2xl p-7 sm:p-8 hover:bg-white/[0.06] transition-colors duration-300">
+            <div class="flex items-center gap-1 mb-5">
+              <i
+                data-lucide="star"
+                class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+              <i
+                data-lucide="star"
+                class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+              <i
+                data-lucide="star"
+                class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+              <i
+                data-lucide="star"
+                class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+              <i
+                data-lucide="star"
+                class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+            </div>
+            <svg
+              class="w-8 h-8 text-brand-500/30 mb-4"
+              viewBox="0 0 24 24"
+              fill="currentColor">
+              <path
+                d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+            </svg>
+            <p class="text-coal-300 leading-[1.75] text-[15px] mb-7">
+              Amir arrived quickly and tested the safety of the socket. He was
+              very friendly and polite. I would definitely recommend Amir and
+              call him if there was a problem. He is knowledgeable and
+              efficient. Thanks Amir 😊 …
+            </p>
+            <div
+              class="flex items-center gap-3 pt-5 border-t border-white/[0.07]">
+              <div
+                class="w-10 h-10 bg-brand-600/80 rounded-full flex items-center justify-center text-white font-bold text-xs">
+                ER
+              </div>
+              <div>
+                <p class="text-white font-medium text-sm">Google Review</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal text-center mt-12">
+          <a
+            href="tel:+447429177244"
+            class="inline-flex items-center gap-2.5 px-8 py-4 bg-brand-600 hover:bg-brand-500 text-white font-bold text-sm rounded-xl transition-all cta-primary">
+            <i data-lucide="phone" class="w-4 h-4"></i>
+            Experience 5-Star Service — Call Amir Now
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ GALLERY SECTION ═══════════ -->
+    <section id="gallery" class="py-20 sm:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14 sm:mb-18">
+          <span
+            class="reveal inline-block text-brand-600 font-semibold text-xs tracking-[0.15em] uppercase mb-3"
+            >Our Work</span
+          >
+          <h2
+            class="reveal reveal-d1 font-serif text-2xl sm:text-3xl lg:text-[2.25rem] text-coal-950 tracking-tight mb-4">
+            Recent Electrical Projects in Manchester
+          </h2>
+          <p
+            class="reveal reveal-d2 text-coal-500 text-base sm:text-lg leading-relaxed">
+            A visual look at our certified domestic installations, fuse box
+            upgrades, and commercial lighting projects.
+          </p>
+        </div>
+
+        <div
+          class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
+          <!-- Image 1 -->
+          <div
+            class="gallery-item reveal relative rounded-xl sm:rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer group/img"
+            onclick="openLightbox(0)">
+            <img
+              src="images/commercial-electrical-contractor-manchester.jpg"
+              alt="Commercial office lighting installation Manchester"
+              class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-300" />
+            <div
+              class="absolute inset-0 bg-black/60 opacity-0 group-hover/img:opacity-100 transition-opacity flex items-center justify-center p-3 text-center">
+              <span
+                class="text-white font-bold text-xs sm:text-sm tracking-wide uppercase"
+                >Commercial Lighting</span
+              >
+            </div>
+          </div>
+
+          <!-- Image 2 -->
+          <div
+            class="gallery-item reveal reveal-d1 relative rounded-xl sm:rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer group/img"
+            onclick="openLightbox(1)">
+            <img
+              src="images/circuit-breaker-panel-installation-manchester.jpg"
+              alt="Certified fuse box circuit breaker replacement Manchester"
+              class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-300" />
+            <div
+              class="absolute inset-0 bg-black/60 opacity-0 group-hover/img:opacity-100 transition-opacity flex items-center justify-center p-3 text-center">
+              <span
+                class="text-white font-bold text-xs sm:text-sm tracking-wide uppercase"
+                >Circuit Breakers</span
+              >
+            </div>
+          </div>
+
+          <!-- Image 3 -->
+          <div
+            class="gallery-item reveal reveal-d2 relative rounded-xl sm:rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer group/img"
+            onclick="openLightbox(2)">
+            <img
+              src="images/electrical-safety-certificate-landlords-manchester.jpg"
+              alt="Domestic kitchen LED spotlight wiring preparation Manchester"
+              class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-300" />
+            <div
+              class="absolute inset-0 bg-black/60 opacity-0 group-hover/img:opacity-100 transition-opacity flex items-center justify-center p-3 text-center">
+              <span
+                class="text-white font-bold text-xs sm:text-sm tracking-wide uppercase"
+                >Spotlight Wiring</span
+              >
+            </div>
+          </div>
+
+          <!-- Image 4 -->
+          <div
+            class="gallery-item reveal reveal-d3 relative rounded-xl sm:rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer group/img"
+            onclick="openLightbox(3)">
+            <img
+              src="images/emergency-electrician-manchester-voltamir.jpg"
+              alt="Complete house fuse box wiring installation Manchester"
+              class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-300" />
+            <div
+              class="absolute inset-0 bg-black/60 opacity-0 group-hover/img:opacity-100 transition-opacity flex items-center justify-center p-3 text-center">
+              <span
+                class="text-white font-bold text-xs sm:text-sm tracking-wide uppercase"
+                >Fuse Box Install</span
+              >
+            </div>
+          </div>
+
+          <!-- Image 5 -->
+          <div
+            class="gallery-item reveal relative rounded-xl sm:rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer group/img"
+            onclick="openLightbox(4)">
+            <img
+              src="images/ev-charger-installation-voltamir-electrical.jpg"
+              alt="Kitchen appliance electrical safety bonding and wiring Manchester"
+              class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-300" />
+            <div
+              class="absolute inset-0 bg-black/60 opacity-0 group-hover/img:opacity-100 transition-opacity flex items-center justify-center p-3 text-center">
+              <span
+                class="text-white font-bold text-xs sm:text-sm tracking-wide uppercase"
+                >Appliance Bonding</span
+              >
+            </div>
+          </div>
+
+          <!-- Image 6 -->
+          <div
+            class="gallery-item reveal reveal-d1 relative rounded-xl sm:rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer group/img"
+            onclick="openLightbox(5)">
+            <img
+              src="images/electrical-fault-finding-manchester-uk.jpg"
+              alt="Modern home kitchen feature light fitting installer Manchester"
+              class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-300" />
+            <div
+              class="absolute inset-0 bg-black/60 opacity-0 group-hover/img:opacity-100 transition-opacity flex items-center justify-center p-3 text-center">
+              <span
+                class="text-white font-bold text-xs sm:text-sm tracking-wide uppercase"
+                >Feature Lighting</span
+              >
+            </div>
+          </div>
+
+          <!-- Image 7 -->
+          <div
+            class="gallery-item reveal reveal-d2 relative rounded-xl sm:rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer group/img"
+            onclick="openLightbox(6)">
+            <img
+              src="images/domestic-rewiring-led-lights-manchester.jpg"
+              alt="External weatherproof commercial electrical conduit installation Manchester"
+              class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-300" />
+            <div
+              class="absolute inset-0 bg-black/60 opacity-0 group-hover/img:opacity-100 transition-opacity flex items-center justify-center p-3 text-center">
+              <span
+                class="text-white font-bold text-xs sm:text-sm tracking-wide uppercase"
+                >Conduit Fitting</span
+              >
+            </div>
+          </div>
+
+          <!-- Image 8 -->
+          <div
+            class="gallery-item reveal reveal-d3 relative rounded-xl sm:rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer group/img"
+            onclick="openLightbox(7)">
+            <img
+              src="images/manchester-fuse-box-upgrade-voltamir-electrical.jpg"
+              alt="Domestic kitchen plug socket installation and fault finding Manchester"
+              class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-300" />
+            <div
+              class="absolute inset-0 bg-black/60 opacity-0 group-hover/img:opacity-100 transition-opacity flex items-center justify-center p-3 text-center">
+              <span
+                class="text-white font-bold text-xs sm:text-sm tracking-wide uppercase"
+                >Socket Installation</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ LIGHTBOX ═══════════ -->
+    <div
+      id="lightbox"
+      class="lightbox-overlay fixed inset-0 z-[70] bg-coal-950/95 backdrop-blur-md flex items-center justify-center opacity-0 pointer-events-none"
+      onclick="closeLightbox(event)">
+      <button
+        onclick="closeLightbox(event, true)"
+        class="absolute top-4 right-4 sm:top-6 sm:right-6 w-10 h-10 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors z-10">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <button
+        onclick="prevImage(event)"
+        class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-12 sm:h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors z-10">
+        <i data-lucide="chevron-left" class="w-5 h-5"></i>
+      </button>
+      <button
+        onclick="nextImage(event)"
+        class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-12 sm:h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors z-10">
+        <i data-lucide="chevron-right" class="w-5 h-5"></i>
+      </button>
+      <img
+        id="lightbox-img"
+        class="lightbox-img max-w-[90vw] max-h-[85vh] object-contain rounded-xl"
+        src=""
+        alt="Gallery image" />
+      <div
+        class="absolute bottom-4 sm:bottom-6 text-white/50 text-xs font-medium tracking-wider"
+        id="lightbox-counter"></div>
+    </div>
+
+    <!-- ═══════════ CONTACT SECTION ═══════════ -->
+    <section id="contact" class="py-20 sm:py-28 bg-coal-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span
+            class="inline-block text-brand-600 font-bold text-xs tracking-[0.15em] uppercase mb-3">
+            Contact
+          </span>
+          <h2
+            class="font-serif text-3xl sm:text-4xl lg:text-[3rem] text-coal-950 tracking-tight mb-4">
+            Get a Free Quote or Request a Callback
+          </h2>
+          <p
+            class="text-coal-600 text-base sm:text-lg font-medium leading-relaxed">
+            Fill out our quick form and Amir will contact you within 60 minutes
+            for urgent Manchester inquiries.
+          </p>
+        </div>
+
+        <div
+          class="bg-white border border-coal-100 shadow-[0_24px_80px_-40px_rgba(15,23,42,0.18)] rounded-[2rem] overflow-hidden">
+          <div class="flex flex-col lg:flex-row">
+            <div
+              class="lg:w-1/2 p-6 sm:p-10 border-b lg:border-b-0 lg:border-r border-coal-100">
+              <div class="max-w-xl mx-auto">
+                <div class="mb-8">
+                  <p
+                    class="text-sm uppercase tracking-[0.2em] font-semibold text-brand-600 mb-3">
+                    Request a Callback
+                  </p>
+                  <h3
+                    class="text-2xl sm:text-3xl font-semibold text-coal-950 tracking-tight">
+                    Need expert electrical support?
+                  </h3>
+                  <p class="text-coal-500 mt-4 leading-relaxed">
+                    Fill out the form and Amir will call back to assist with
+                    your Manchester property.
+                  </p>
+                </div>
+
+                <form id="contact-form" class="space-y-5">
+                  <div>
+                    <label
+                      for="name"
+                      class="block text-xs font-semibold text-coal-700 mb-2 uppercase tracking-wider">
+                      Name
+                    </label>
+                    <input
+                      type="text"
+                      id="name"
+                      name="name"
+                      required
+                      class="w-full px-4 py-3.5 bg-coal-50 border border-coal-200 rounded-3xl text-coal-900 placeholder-coal-300 text-sm transition-all duration-200" />
+                  </div>
+
+                  <div>
+                    <label
+                      for="phone"
+                      class="block text-xs font-semibold text-coal-700 mb-2 uppercase tracking-wider">
+                      Phone Number
+                    </label>
+                    <input
+                      type="tel"
+                      id="phone"
+                      name="phone"
+                      required
+                      class="w-full px-4 py-3.5 bg-coal-50 border border-coal-200 rounded-3xl text-coal-900 placeholder-coal-300 text-sm transition-all duration-200" />
+                  </div>
+
+                  <div>
+                    <label
+                      for="message"
+                      class="block text-xs font-semibold text-coal-700 mb-2 uppercase tracking-wider">
+                      Message
+                    </label>
+                    <textarea
+                      id="message"
+                      name="message"
+                      required
+                      rows="5"
+                      placeholder="Describe the electrical work you need..."
+                      class="w-full px-4 py-3.5 bg-coal-50 border border-coal-200 rounded-3xl text-coal-900 placeholder-coal-300 text-sm transition-all duration-200 resize-none"></textarea>
+                  </div>
+
+                  <button
+                    type="submit"
+                    id="submit-btn"
+                    class="w-full inline-flex items-center justify-center gap-2.5 px-6 py-4 bg-brand-600 hover:bg-brand-700 text-white font-bold text-[15px] rounded-3xl transition-all cta-primary">
+                    <i data-lucide="send" class="w-4 h-4"></i>
+                    Request Callback
+                  </button>
+
+                  <p class="text-center text-coal-400 text-xs">
+                    For urgent matters, call
+                    <a
+                      href="tel:+447429177244"
+                      class="text-brand-600 font-semibold hover:underline">
+                      07429 177244
+                    </a>
+                    directly.
+                  </p>
+                </form>
+
+                <div
+                  id="form-success"
+                  class="hidden mt-8 bg-brand-50 border border-green-200 rounded-3xl p-8 text-center shadow-sm">
+                  <div
+                    class="w-16 h-16 bg-green-100 rounded-3xl flex items-center justify-center mx-auto mb-5">
+                    <i
+                      data-lucide="check-circle-2"
+                      class="w-8 h-8 text-green-600"></i>
+                  </div>
+                  <h3
+                    class="font-semibold text-coal-950 text-xl mb-2 tracking-tight">
+                    Message Sent!
+                  </h3>
+                  <p class="text-coal-500 text-sm mb-5 max-w-xs mx-auto">
+                    Amir will get back to you shortly. For urgent requests,
+                    please call directly.
+                  </p>
+                  <a
+                    href="tel:+447429177244"
+                    class="inline-flex items-center gap-2.5 px-7 py-3.5 bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm rounded-3xl transition-all cta-primary">
+                    <i data-lucide="phone" class="w-4 h-4"></i>
+                    Call 07429 177244
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:w-1/2 p-6 sm:p-10 flex flex-col justify-between">
+              <div class="mb-8">
+                <p
+                  class="text-sm uppercase tracking-[0.2em] font-semibold text-brand-600 mb-3">
+                  Live Location
+                </p>
+                <h3
+                  class="text-2xl sm:text-3xl font-semibold text-coal-950 tracking-tight">
+                  Serving All Greater Manchester
+                </h3>
+                <p class="text-coal-500 mt-4 leading-relaxed">
+                  View our active business service coverage on the official live
+                  Google Map.
+                </p>
+              </div>
+
+              <div
+                class="rounded-[1.75rem] overflow-hidden border border-coal-100 shadow-sm h-[420px] bg-coal-100">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d148.424243662259!2d-2.2236486880633257!3d53.472250629381236!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa2fd212946b997ab%3A0xc5fe280b5d535066!2sVoltamir%20Electrical%20ltd!5e0!3m2!1sen!2s!4v1782296643498!5m2!1sen!2s"
+                  width="100%"
+                  height="100%"
+                  style="border: 0"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  class="w-full h-full min-h-[350px] lg:h-full"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ FINAL CTA BANNER ═══════════ -->
+    <section class="bg-brand-600 relative overflow-hidden">
+      <div
+        class="absolute inset-0"
+        style="
+          background: radial-gradient(
+            ellipse 80% 60% at 30% 50%,
+            rgba(255, 255, 255, 0.08),
+            transparent
+          );
+        "></div>
+      <div
+        class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-18">
+        <div
+          class="flex flex-col lg:flex-row items-center justify-between gap-8 text-center lg:text-left">
+          <div>
+            <h2
+              class="font-serif text-xl sm:text-2xl lg:text-3xl text-white tracking-tight mb-2">
+              Need an Electrician? Don't Wait.
+            </h2>
+            <p class="text-brand-200 text-sm sm:text-base">
+              Top-Rated Service · Fast emergency response guaranteed
+            </p>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-3 flex-shrink-0">
+            <a
+              href="tel:+447429177244"
+              class="flex items-center justify-center gap-2.5 px-8 py-4 bg-white text-brand-700 font-bold text-sm rounded-xl hover:bg-brand-50 transition-colors shadow-xl shadow-brand-900/20">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+              Call 07429 177244
+            </a>
+            <a
+              href="https://wa.me/447429177244?text=Hi%20Amir%2C%20I%20need%20electrical%20help."
+              target="_blank"
+              rel="noopener"
+              class="flex items-center justify-center gap-2.5 px-8 py-4 bg-brand-700 text-white font-semibold text-sm rounded-xl hover:bg-brand-800 transition-colors border border-brand-500/50">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ FOOTER ═══════════ -->
+    <footer class="bg-coal-950 text-coal-400 pt-16 sm:pt-20 pb-8">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 mb-14">
+          <div class="sm:col-span-2 lg:col-span-1">
+            <div class="flex items-center gap-2.5 mb-5">
+              <div
+                class="w-9 h-9 bg-brand-600 rounded-lg flex items-center justify-center">
+                <img
+                  src="images/voltamir-electrical-ltd.png"
+                  alt="Voltamir Electrical Ltd Logo"
+                  class="w-10 h-10 object-contain" />
+              </div>
+              <div class="leading-tight">
+                <span class="font-bold text-white text-sm block tracking-tight"
+                  >Voltamir</span
+                >
+                <span
+                  class="text-[10px] text-coal-500 font-medium tracking-widest uppercase"
+                  >Electrical Ltd</span
+                >
+              </div>
+            </div>
+            <p class="text-sm leading-relaxed mb-5 text-coal-500">
+              Fully insured and certified electrical services across Greater
+              Manchester. Professional, reliable, and always ready.
+            </p>
+            <div class="flex items-center gap-2 text-sm"></div>
+          </div>
+
+          <div>
+            <h4
+              class="text-white font-semibold text-xs uppercase tracking-[0.12em] mb-5">
+              Services
+            </h4>
+            <ul class="space-y-3 text-sm">
+              <li>
+                <a
+                  href="#services"
+                  class="hover:text-brand-400 transition-colors"
+                  >Emergency Electrical Repairs</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#services"
+                  class="hover:text-brand-400 transition-colors"
+                  >Full House Rewiring</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#services"
+                  class="hover:text-brand-400 transition-colors"
+                  >Lighting Installation</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#services"
+                  class="hover:text-brand-400 transition-colors"
+                  >Socket & Switch Fitting</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#services"
+                  class="hover:text-brand-400 transition-colors"
+                  >Oven & Cooker Installation</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#services"
+                  class="hover:text-brand-400 transition-colors"
+                  >Electrical Fault Finding</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#services"
+                  class="hover:text-brand-400 transition-colors"
+                  >Electrical Safety Inspection</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4
+              class="text-white font-semibold text-xs uppercase tracking-[0.12em] mb-5">
+              Quick Links
+            </h4>
+            <ul class="space-y-3 text-sm">
+              <li>
+                <a href="#about" class="hover:text-brand-400 transition-colors"
+                  >About Amir</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#gallery"
+                  class="hover:text-brand-400 transition-colors"
+                  >Our Work</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#reviews"
+                  class="hover:text-brand-400 transition-colors"
+                  >Reviews</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#contact"
+                  class="hover:text-brand-400 transition-colors"
+                  >Get Free Quote</a
+                >
+              </li>
+              <li>
+                <a
+                  href="tel:+447429177244"
+                  class="hover:text-brand-400 transition-colors"
+                  >Emergency Call</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4
+              class="text-white font-semibold text-xs uppercase tracking-[0.12em] mb-5">
+              Contact
+            </h4>
+            <ul class="space-y-4 text-sm">
+              <li>
+                <a
+                  href="tel:+447429177244"
+                  class="flex items-center gap-2.5 hover:text-brand-400 transition-colors group">
+                  <i data-lucide="phone" class="w-4 h-4 text-brand-500"></i>
+                  07429 177244
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://wa.me/447429177244"
+                  target="_blank"
+                  rel="noopener"
+                  class="flex items-center gap-2.5 hover:text-green-400 transition-colors">
+                  <svg
+                    class="w-4 h-4 text-green-500"
+                    viewBox="0 0 24 24"
+                    fill="currentColor">
+                    <path
+                      d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                  </svg>
+                  WhatsApp
+                </a>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="star" class="w-4 h-4 text-yellow-500"></i>
+                ⭐ 5.0 Rated on Google
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-white/[0.06] pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-coal-600">
+          <p>© 2026 Voltamir Electrical Ltd. All rights reserved.</p>
+          <p>Professional Electrical Services in Manchester, UK</p>
+        </div>
+      </div>
+      <!-- BACK TO TOP ARROW BUTTON -->
+      <button
+        id="back-to-top-btn"
+        class="fixed bottom-6 right-6 z-50 p-3 sm:p-3.5 bg-brand-600 hover:bg-brand-700 text-white rounded-full shadow-2xl transition-all duration-300 transform scale-0 translate-y-10 opacity-0 cursor-pointer flex items-center justify-center border border-white/10 group"
+        aria-label="Scroll back to top">
+        <svg
+          class="w-5 h-5 sm:w-6 sm:h-6 transition-transform group-hover:-translate-y-1"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+          stroke-width="3">
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M5 10l7-7m0 0l7 7m-7-7v18" />
+        </svg>
+      </button>
+    </footer>
+
+    <!-- ═══════════ MOBILE STICKY CTA ═══════════ -->
+    <div
+      id="mobile-cta"
+      class="fixed bottom-0 left-0 right-0 z-50 lg:hidden bg-white/95 backdrop-blur-xl border-t border-coal-200/60 shadow-[0_-8px_30px_rgba(0,0,0,0.08)] translate-y-full transition-transform duration-300">
+      <div class="flex items-center gap-2 p-2.5 px-3">
+        <a
+          href="tel:+447429177244"
+          class="flex-1 flex items-center justify-center gap-2 py-3.5 bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm rounded-xl transition-colors shadow-lg shadow-brand-600/25">
+          <i data-lucide="phone" class="w-4 h-4"></i>
+          Call Now
+        </a>
+        <a
+          href="https://wa.me/447429177244?text=Hi%20Amir%2C%20I%20need%20electrical%20help."
+          target="_blank"
+          rel="noopener"
+          class="flex items-center justify-center gap-2 py-3.5 px-5 bg-green-500 hover:bg-green-600 text-white font-semibold text-sm rounded-xl transition-colors">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+          </svg>
+        </a>
+        <a
+          href="#contact"
+          class="flex items-center justify-center py-3.5 px-4 bg-coal-100 hover:bg-coal-200 text-coal-700 font-semibold text-sm rounded-xl transition-colors">
+          <i data-lucide="message-square" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- ═══════════ TOAST CONTAINER ═══════════ -->
+    <div
+      id="toast-container"
+      class="fixed top-20 right-4 z-[80] space-y-2"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
